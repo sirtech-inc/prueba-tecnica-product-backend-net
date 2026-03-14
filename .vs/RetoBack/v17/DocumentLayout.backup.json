@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josec\\source\\repos\\RetoBack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|c:\\users\\josec\\source\\repos\\retoback\\api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|solutionrelative:api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|c:\\users\\josec\\source\\repos\\retoback\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|c:\\users\\josec\\source\\repos\\retoback\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|c:\\users\\josec\\source\\repos\\retoback\\api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|solutionrelative:api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D97BA76-7D46-4FE4-B056-6FE55FD0A490}|Infraestructure\\Infraestructure.csproj|c:\\users\\josec\\source\\repos\\retoback\\infraestructure\\extensions\\injectionexntensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D97BA76-7D46-4FE4-B056-6FE55FD0A490}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\extensions\\injectionexntensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|c:\\users\\josec\\source\\repos\\retoback\\application\\extensions\\injectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|solutionrelative:application\\extensions\\injectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|c:\\users\\josec\\source\\repos\\retoback\\application\\mappers\\productmappingsprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|solutionrelative:application\\mappers\\productmappingsprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|c:\\users\\josec\\source\\repos\\retoback\\application\\dtos\\product\\productrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|solutionrelative:application\\dtos\\product\\productrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|c:\\users\\josec\\source\\repos\\retoback\\application\\dtos\\product\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|solutionrelative:application\\dtos\\product\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A7CB0B5-4AE2-4397-AA6B-61D864DD1BA3}|Domain\\Domain.csproj|c:\\users\\josec\\source\\repos\\retoback\\domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A7CB0B5-4AE2-4397-AA6B-61D864DD1BA3}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D97BA76-7D46-4FE4-B056-6FE55FD0A490}|Infraestructure\\Infraestructure.csproj|c:\\users\\josec\\source\\repos\\retoback\\infraestructure\\persistences\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D97BA76-7D46-4FE4-B056-6FE55FD0A490}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\persistences\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|c:\\users\\josec\\source\\repos\\retoback\\application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21591109-F1DB-4E45-98FB-3B6E8771E6CA}|Application\\Application.csproj|solutionrelative:application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|c:\\users\\josec\\source\\repos\\retoback\\api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA814217-9CE8-4C00-9CE6-419A90311C48}|Api\\Api.csproj|solutionrelative:api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D97BA76-7D46-4FE4-B056-6FE55FD0A490}|Infraestructure\\Infraestructure.csproj|c:\\users\\josec\\source\\repos\\retoback\\infraestructure\\persistences\\contexts\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D97BA76-7D46-4FE4-B056-6FE55FD0A490}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\persistences\\contexts\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D97BA76-7D46-4FE4-B056-6FE55FD0A490}|Infraestructure\\Infraestructure.csproj|c:\\users\\josec\\source\\repos\\retoback\\infraestructure\\infraestructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0D97BA76-7D46-4FE4-B056-6FE55FD0A490}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\infraestructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Api\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T02:26:23.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:11:45.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Dtos\\Product\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\Product\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Dtos\\Product\\ProductDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\Product\\ProductDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:11:34.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\appsettings.json",
+              "RelativeToolTip": "Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T23:58:57.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InjectionExntensions.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Infraestructure\\Extensions\\InjectionExntensions.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Extensions\\InjectionExntensions.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Infraestructure\\Extensions\\InjectionExntensions.cs",
+              "RelativeToolTip": "Infraestructure\\Extensions\\InjectionExntensions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T23:50:53.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-14T00:07:01.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\Program.cs",
+              "RelativeDocumentMoniker": "Api\\Program.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\Program.cs",
+              "RelativeToolTip": "Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T22:39:38.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductMappingsProfile.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Mappers\\ProductMappingsProfile.cs",
+              "RelativeDocumentMoniker": "Application\\Mappers\\ProductMappingsProfile.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Mappers\\ProductMappingsProfile.cs",
+              "RelativeToolTip": "Application\\Mappers\\ProductMappingsProfile.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:19:15.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Api\\appsettings.Development.json",
+              "RelativeToolTip": "Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-14T00:05:05.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Dtos\\Product\\ProductRequestDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\Product\\ProductRequestDto.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Dtos\\Product\\ProductRequestDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\Product\\ProductRequestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:12:43.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InjectionExtension.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Extensions\\InjectionExtension.cs",
+              "RelativeDocumentMoniker": "Application\\Extensions\\InjectionExtension.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Extensions\\InjectionExtension.cs",
+              "RelativeToolTip": "Application\\Extensions\\InjectionExtension.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:49:50.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Infraestructure\\Persistences\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Persistences\\Repository\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Infraestructure\\Persistences\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "Infraestructure\\Persistences\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T00:54:47.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T00:54:53.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Infraestructure\\Persistences\\Contexts\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Persistences\\Contexts\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Infraestructure\\Persistences\\Contexts\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "Infraestructure\\Persistences\\Contexts\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T23:43:11.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Infraestructure.csproj",
+              "DocumentMoniker": "C:\\Users\\josec\\source\\repos\\RetoBack\\Infraestructure\\Infraestructure.csproj",
+              "RelativeDocumentMoniker": "Infraestructure\\Infraestructure.csproj",
+              "ToolTip": "C:\\Users\\josec\\source\\repos\\RetoBack\\Infraestructure\\Infraestructure.csproj",
+              "RelativeToolTip": "Infraestructure\\Infraestructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-13T22:50:39.668Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
